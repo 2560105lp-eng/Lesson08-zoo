@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+
+<title>入園料 - ふれあい動物園</title>
+
+<meta name="description" content="ふれあい動物園の入園料ページです。">
+
+<!-- レスポンシブにするためのビューポート -->
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<!-- 数字が自動で電話番号のリンクにならないようにする -->
+<meta name="format-detection" content="telephone=no">
+
+<!-- ファビコンのリンク：トップページとは参照先の階層を変更 -->
+<link rel="shortcut icon" href="../img/favicon.ico">
+
+<!--
+  Webフォントの読み込み：Google Fontsを使用
+  【読み込むフォント】
+  * Kiwi Maru - Medium 500
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kiwi+Maru:wght@500&display=swap" rel="stylesheet">
+
+<!-- リセットcss：トップページとは参照先の階層を変更 -->
+<link rel="stylesheet" href="../css/normalize.css">
+<!-- drawer.css -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/drawer/3.2.2/css/drawer.min.css" media="screen and (max-width: 768px)">
+<!-- 作成したcss：トップページとは参照先の階層を変更 -->
+<link rel="stylesheet" href="../css/style.css">
+
+</head>
+
+<!-- drawerを動かすためのクラス -->
+<body class="drawer drawer--right">
+
+  <!-- ヘッダー -->
+  <header class="header">
+
+    <!-- ヘッダーの中 -->
+    <div class="header-container">
+
+      <!-- ロゴ -->
+      <h1 class="logo">
+        <a href="../index.html">
+          <img src="../img/logo.png" alt="ふれあい動物園" width="311" height="70">
+        </a>
+      </h1>
+
+      <!-- スマホナビゲーション用ハンバーガー -->
+      <button type="button" class="drawer-toggle drawer-hamburger">
+        <span class="sr-only">toggle navigation</span>
+        <span class="drawer-hamburger-icon"></span>
+      </button>
+
+      <!-- ナビゲーション -->
+      <nav class="drawer-nav">
+        <ul class="drawer-menu">
+          <li><a class="drawer-menu-item" href="../index.html">Home</a></li>
+          <li><a class="drawer-menu-item" href="../price/index.html">入園料</a></li>
+          <li><a class="drawer-menu-item" href="../contact/index.html">お問い合わせ</a></li>
+        </ul>
+      </nav>
+
+    </div>
+    <!-- ここまでヘッダーの中 -->
+
+  </header>
+
+  <!-- メインコンテンツ -->
+  <main>
+
+    <!-- セクション -->
+    <section class="section">
+      <h2 class="heading-section">入園料</h2>
+      <!-- テーブル -->
+      <table class="price-table">
+        <!-- テーブルのヘッダー -->
+        <thead>
+          <!-- テーブルの行 -->
+          <tr>
+            <!-- テーブルの見出し -->
+            <th>区分</th>
+            <th>個人</th>
+            <th>団体<br>（10名以上）</th>
+          </tr>
+        </thead>
+        <!-- テーブルのボディ -->
+        <tbody>
+          <!-- テーブルの行 -->
+          <tr>
+            <!-- テーブルの通常要素 -->
+            <th>一般</th>
+            <td>1100円</td>
+            <td>1000円</td>
+          </tr>
+          <tr>
+            <th>中学生</th>
+            <td>600円</td>
+            <td>500円</td>
+          </tr>
+          <tr>
+            <th>小学生以下</th>
+            <td>400円</td>
+            <td>200円</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+  </main>
+
+  <!-- フッター -->
+  <footer class="footer">
+
+    <p class="footer-logo">
+      <a href="../index.html">
+        <img src="../img/logo_footer.png" alt="ふれあい動物園" width="227" height="109">
+      </a>
+    </p>
+
+    <address class="footer-address">〒123-4567　東京都千代田区神田神保町1-105<br>
+    TEL・FAX 03-1234-XXXX<br>
+    営業時間：9:00 ~ 17:00<br>
+    休館日：火曜日、木曜日</address>
+
+    <div class="footer-sns">
+      <a href="" target="_blank"><img src="../img/icon_instagram.png" alt="instagram" width="46" height="46"></a>
+      <a href="" target="_blank"><img src="../img/icon_facebook.png" alt="facebook" width="46" height="46"></a>
+    </div>
+
+    <p class="copyright"><small>&copy;Copyright MdN Corporation. All rights reserved.</small></p>
+
+  </footer>
+
+  <!-- jquery & iScroll -->
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.0/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/iScroll/5.2.0/iscroll.min.js"></script>
+<!-- drawer.js -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/drawer/3.2.2/js/drawer.min.js"></script>
+<!-- 作成したjs：トップページとは参照先の階層を変更 -->
+<script src="../js/common.js"></script>
+</body>
+</html>

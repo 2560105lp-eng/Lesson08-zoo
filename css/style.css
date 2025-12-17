@@ -1,0 +1,339 @@
+@charset "utf-8";
+* {
+    box-sizing: border-box;
+}
+/* 初期スタイル */
+body {
+    font-family: "Kiwi Maru", serif;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #1d1d1d;
+    background-color: #fff;
+}
+h1,h2,h3,h4,h5,h6 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+a {
+    color: #1d1d1d;
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+}
+p {
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+ul {
+    padding: 0;
+    margin-top: 0;
+    margin-bottom: 20px;
+    list-style: none;
+}
+figure {
+    margin: 0;
+}
+img {
+    max-width: 100%;
+    height: auto;
+    vertical-align: middle;
+}
+address {
+    font-style: normal;
+}
+/* ここから */
+header{
+    background-color: #2e804a;
+}
+
+.header-container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 1040px;
+    padding: 25px 20px;
+    margin: 0 auto;
+}
+
+.section{
+    max-width: 1040px;
+    padding: 100px 20px;
+    margin: 0 auto;
+
+}
+
+.heading-section{
+    margin-bottom: 50px;
+    font-size: 36px;
+    font-weight: 500;
+    color: #64491d;
+    text-align: center;
+
+}
+
+.logo{
+    margin: 0;
+    text-align: center;
+}
+
+.drawer-hamburger{
+    display: none;
+}
+
+.drawer-menu{
+    display: flex;
+    justify-content: flex-end;
+    margin: 0;
+}
+
+.drawer-menu li{
+    margin-left: 40px;
+}
+
+.drawer-menu-item{
+    font-size: 20px;
+    color: white;
+    text-transform: uppercase;
+}
+
+.drawer-menu-item:hover{
+    color: white;
+}
+
+.top{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 378px;
+    background:url("../img/top.png") center bottom/cover no-repeat;
+}
+
+.top-text{
+    margin: 0;
+    font-size: 60px;
+    font-weight: 500;
+    color: #fff;
+    text-align: center;
+    letter-spacing: 0.05em;
+
+}
+
+.event{
+    display: grid;
+    gap: 20px;
+    grid-template-columns: 1fr 1fr 1fr;
+    letter-spacing: 0.1em;
+    
+}
+
+.event-image{
+    margin-bottom: 15px;
+
+}
+
+.event-heading{
+    margin-bottom: 15px;
+    font-size: 20px;
+    color: #64491d;
+    text-align: center;
+    letter-spacing: 0.01em;
+
+}
+
+.footer{
+    padding: 50px 0 20px;
+    color: #f6f1eb;
+    text-align: center;
+    background-color: #64491d;
+}
+
+.footer-logo{
+    margin-bottom: 20px;
+}
+
+.footer-address{
+    margin: 0 0 20px;
+}
+
+.footer-sns{
+    margin: 0 0 20px;
+    text-align: center;
+}
+
+.footer-sns img{
+    margin: 0 10px;
+}
+
+.copyright{
+    margin: 0;/
+}
+
+.copyright small{
+    font-size: 10px;
+}
+
+/* 入園料 */
+
+.price-table{
+    width: 100%;
+    font-size: 18px;
+    color: #64491d;
+    table-layout: fixed;
+    border-collapse: collapse;
+}
+
+.price-table thead{
+    color: white;
+    background-color: #9d855f;
+
+}
+
+.price-table th{
+    padding: 10px 20px;
+    border: 1px solid #64491d;
+
+}
+
+.price-table td{
+    padding: 20px 20px;
+    border: 1px solid #64491d;
+
+}
+
+.price-table tbody th{
+    text-align: center;
+
+}
+/* 入園料 */
+
+/* お問い合わせ */
+
+.form-group{
+    display: grid;
+    margin-bottom: 20px;
+    grid-template-columns: 300px 1fr;
+}
+
+.form-label{
+    padding-top: 8px;
+    font-size: 18px;
+    color: #1d1d1d;
+}
+
+.form-btn{
+    margin: 30px 0;
+    text-align: center;
+}
+
+/* フォームの入力 */
+
+input[type="text"],
+input[type="email"],
+textarea{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #1d1d1d;
+
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+textarea:focus{
+    outline: none;
+}
+
+/* 送信ボタン */
+
+button[type="submit"]{
+    width: 170px;
+    height: 40px;
+    font-size: 18px;
+    color: #64491d;
+    cursor: pointer;
+    background: white;
+    border: 1px solid #64491d;
+}
+
+button[type="submit"]:hover{
+    color: white;
+    background: #64491d;
+}
+
+/* SmartPhone ver. */
+@media screen and (max-width:768px) {
+    .header-container{
+        height: 60px;
+        padding: 0 20px;
+    }
+    .logo{
+        width: 140px;
+        height: 32px;
+    }
+    .logo img{
+        vertical-align: top;
+    }
+
+    /* SmartPhone Hamburger */
+    .drawer-hamburger{
+        display: block;
+        background-color: #2e804a;
+    }
+    .drawer-hamburger:hover{
+        background-color: #5b9a59;
+    }
+    .drawer-hamburger-icon,
+    .drawer-hamburger-icon::after,
+    .drawer-hamburger-icon::before{
+        background-color: white;
+    }
+    .drawer-nav{
+        background-color: #9d855f;
+    }
+    .drawer-menu{
+        display: block;
+        padding: 20px 0 0;
+    }
+
+    /* Footer */
+    .footer-logo{
+        width: 226px;
+        margin-right: auto;
+        margin-left: auto;
+    }
+    .footer-address{
+        font-size: 14px;
+    }
+
+    /* Section */
+    .section{
+        padding: 50px 20px;
+    }
+
+    /* Heading-Section */
+    .heading-section{
+        font-size: 26px;
+    }
+
+    /* Top-img */
+    .top{
+        height: 200px;
+        background-image: url("../img/top_sp.png");
+    }
+    .top-text{
+        font-size: 34px;
+    }
+
+    /* Event-info */
+    .event{
+        display: block;
+    }
+    .event-item{
+        max-width: 320px;
+        margin: 0 auto 20px;
+    }
+
+}
+
